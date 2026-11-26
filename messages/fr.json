@@ -1,0 +1,96 @@
+{
+  "Metadata": {
+    "title": "Elysia | Care Beyond Borders",
+    "description": "Services internationaux de rapatriement des défunts à travers les frontières, avec dignité et respect."
+  },
+  "Common": {
+    "loading": "Chargement…",
+    "retry": "Réessayer",
+    "skipToContent": "Aller au contenu principal",
+    "empty": {
+      "title": "Rien à afficher pour le moment",
+      "description": "Il n'y a rien à afficher actuellement. Veuillez revenir bientôt."
+    },
+    "error": {
+      "title": "Une erreur est survenue",
+      "description": "Impossible de charger ce contenu. Veuillez réessayer dans un instant."
+    }
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "description": "La page que vous recherchez a peut-être été déplacée ou n'existe plus.",
+    "home": "Retour à l'accueil",
+    "contact": "Nous contacter"
+  },
+  "Error": {
+    "title": "Une erreur est survenue",
+    "description": "Impossible de charger cette page. Veuillez réessayer ou nous contacter si le problème persiste.",
+    "retry": "Réessayer",
+    "home": "Retour à l'accueil",
+    "reference": "Référence"
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "store": "Boutique",
+    "internationalTransport": "Transport international",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "Header": {
+    "mainNavigation": "Navigation principale",
+    "language": "Langue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "slides": [
+        {
+          "badge": "Rapatriement international",
+          "title": "Transport international des défunts, dans le respect et le professionnalisme",
+          "description": "Elysia prend en charge toutes les démarches de transport des défunts entre les pays du monde, avec rapidité, sécurité et une grande simplicité."
+        },
+        {
+          "badge": "Démarches légales",
+          "title": "Permis d'inhumation et formalités légales complètes",
+          "description": "Nous sommes là pour alléger votre fardeau. Nous réglons tous les documents officiels et permis d'inhumation rapidement et avec la plus grande délicatesse."
+        }
+      ],
+      "actions": {
+        "requestService": "Demander un service",
+        "ourStore": "Notre boutique"
+      },
+      "slider": {
+        "label": "Diapositives de la page d'accueil",
+        "goTo": "Aller à la diapositive {number}",
+        "slideOf": "{current} sur {total}"
+      }
+    },
+    "highlights": {
+      "global": {
+        "title": "Couverture mondiale",
+        "description": "Plus de 100 pays"
+      },
+      "legal": {
+        "title": "Démarches juridiques complètes",
+        "description": "Obtention de toutes les autorisations"
+      },
+      "team": {
+        "title": "Équipe spécialisée",
+        "description": "Longue expérience dans le domaine"
+      }
+    }
+  },
+  "Footer": {
+    "description": "La société Elysia propose des services de transport de défunts avec la plus grande efficacité, en accomplissant toutes les formalités locales et internationales avec dignité et respect.",
+    "copyright": "© {year} Société Elysia. Tous droits réservés.",
+    "quickLinks": "Liens rapides",
+    "services": "Nos services",
+    "contact": "Contactez-nous",
+    "social": "Réseaux sociaux",
+    "opensInNewTab": "s'ouvre dans un nouvel onglet"
+  }
+}

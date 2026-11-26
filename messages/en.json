@@ -1,0 +1,96 @@
+{
+  "Metadata": {
+    "title": "Elysia | Care Beyond Borders",
+    "description": "International care services for transporting the deceased across borders, with dignity and respect."
+  },
+  "Common": {
+    "loading": "Loading…",
+    "retry": "Try again",
+    "skipToContent": "Skip to main content",
+    "empty": {
+      "title": "Nothing here yet",
+      "description": "There is nothing to show at the moment. Please check back soon."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "description": "We could not load this content. Please try again in a moment."
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for may have been moved or no longer exists.",
+    "home": "Back to home",
+    "contact": "Contact us"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "We couldn't load this page. Please try again, or contact us if the problem continues.",
+    "retry": "Try again",
+    "home": "Back to home",
+    "reference": "Reference"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "store": "Store",
+    "internationalTransport": "International Transport",
+    "blog": "Blog",
+    "contact": "Contact Us"
+  },
+  "Header": {
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "slides": [
+        {
+          "badge": "International Repatriation",
+          "title": "International transport of the deceased, with respect and professionalism",
+          "description": "Elysia handles every step of transporting the deceased between countries around the world, swiftly, safely, and with complete ease."
+        },
+        {
+          "badge": "Legal Procedures",
+          "title": "Burial permits and complete legal procedures",
+          "description": "We are here to lighten the burden. We complete all official paperwork and burial permits swiftly and with the utmost understanding."
+        }
+      ],
+      "actions": {
+        "requestService": "Request a Service",
+        "ourStore": "Our Store"
+      },
+      "slider": {
+        "label": "Hero slides",
+        "goTo": "Go to slide {number}",
+        "slideOf": "{current} of {total}"
+      }
+    },
+    "highlights": {
+      "global": {
+        "title": "Global Coverage",
+        "description": "Over 100 countries"
+      },
+      "legal": {
+        "title": "Complete Legal Procedures",
+        "description": "All permits obtained"
+      },
+      "team": {
+        "title": "Specialized Team",
+        "description": "Extensive experience in the field"
+      }
+    }
+  },
+  "Footer": {
+    "description": "Elysia Company offers deceased transportation services with the highest efficiency, completing all local and international procedures with utmost dignity and respect.",
+    "copyright": "© {year} Elysia Company. All rights reserved.",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "contact": "Contact Us",
+    "social": "Social media",
+    "opensInNewTab": "opens in a new tab"
+  }
+}

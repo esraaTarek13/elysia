@@ -1,0 +1,96 @@
+{
+  "Metadata": {
+    "title": "Elysia | Care Beyond Borders",
+    "description": "Servicios internacionales de traslado de fallecidos a través de las fronteras, con dignidad y respeto."
+  },
+  "Common": {
+    "loading": "Cargando…",
+    "retry": "Reintentar",
+    "skipToContent": "Saltar al contenido principal",
+    "empty": {
+      "title": "Aún no hay nada aquí",
+      "description": "No hay nada que mostrar por el momento. Vuelva a consultar pronto."
+    },
+    "error": {
+      "title": "Algo salió mal",
+      "description": "No pudimos cargar este contenido. Inténtelo de nuevo en un momento."
+    }
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "description": "Es posible que la página que busca haya sido movida o ya no exista.",
+    "home": "Volver al inicio",
+    "contact": "Contáctenos"
+  },
+  "Error": {
+    "title": "Algo salió mal",
+    "description": "No pudimos cargar esta página. Inténtelo de nuevo o contáctenos si el problema continúa.",
+    "retry": "Reintentar",
+    "home": "Volver al inicio",
+    "reference": "Referencia"
+  },
+  "Navigation": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "store": "Tienda",
+    "internationalTransport": "Transporte internacional",
+    "blog": "Blog",
+    "contact": "Contacto"
+  },
+  "Header": {
+    "mainNavigation": "Navegación principal",
+    "language": "Idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú"
+  },
+  "home": {
+    "hero": {
+      "slides": [
+        {
+          "badge": "Repatriación internacional",
+          "title": "Traslado internacional de fallecidos con respeto y profesionalidad",
+          "description": "Elysia se encarga de todos los trámites para trasladar fallecidos entre países de todo el mundo, con rapidez, seguridad y total facilidad."
+        },
+        {
+          "badge": "Trámites legales",
+          "title": "Permisos de sepultura y gestión legal integral",
+          "description": "Estamos aquí para aliviar la carga. Gestionamos todos los documentos oficiales y permisos de sepultura con rapidez y la máxima comprensión."
+        }
+      ],
+      "actions": {
+        "requestService": "Solicitar un servicio",
+        "ourStore": "Nuestra tienda"
+      },
+      "slider": {
+        "label": "Diapositivas principales",
+        "slideOf": "{current} de {total}",
+        "goTo": "Ir a la diapositiva {number}"
+      }
+    },
+    "highlights": {
+      "global": {
+        "title": "Cobertura global",
+        "description": "Más de 100 países"
+      },
+      "legal": {
+        "title": "Trámites legales completos",
+        "description": "Gestión de todos los permisos"
+      },
+      "team": {
+        "title": "Equipo especializado",
+        "description": "Amplia experiencia en el sector"
+      }
+    }
+  },
+  "Footer": {
+    "description": "La empresa Elysia ofrece servicios de traslado de fallecidos con la máxima eficiencia, gestionando todos los trámites locales e internacionales con total dignidad y respeto.",
+    "copyright": "© {year} Empresa Elysia. Todos los derechos reservados.",
+    "quickLinks": "Enlaces rápidos",
+    "services": "Nuestros servicios",
+    "contact": "Contáctenos",
+    "social": "Redes sociales",
+    "opensInNewTab": "se abre en una pestaña nueva"
+  }
+}

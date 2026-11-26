@@ -82,6 +82,7 @@
 
   /* Layout */
   --page-px: 1.25rem;
+  --panel-offset: 100%;
 
   /* Fonts */
   --ff-sans: "Noto Sans Variable", system-ui, sans-serif;
@@ -187,6 +188,36 @@ html[lang="ar"] {
 
   /* Easing */
   --ease-brand: var(--ease);
+
+  /* Animations */
+  --animate-loading-grow: loading-grow 1.6s ease-in-out infinite;
+  --animate-panel-in: panel-in var(--dur-m) var(--ease) both;
+  --animate-panel-out: panel-out var(--dur-m) var(--ease) both;
+  --animate-overlay-in: overlay-in var(--dur-m) var(--ease) both;
+  --animate-overlay-out: overlay-out var(--dur-m) var(--ease) both;
+}
+
+/* ---------- Layout ---------- */
+@utility container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--page-px);
+
+  @media (width >= 576px) {
+    max-width: 540px;
+  }
+  @media (width >= 768px) {
+    max-width: 720px;
+  }
+  @media (width >= 992px) {
+    max-width: 960px;
+  }
+  @media (width >= 1200px) {
+    max-width: 1140px;
+  }
+  @media (width >= 1400px) {
+    max-width: 1320px;
+  }
 }
 
 /* ---------- Base ---------- */
@@ -206,6 +237,10 @@ html {
 /* Arabic letters must stay connected, so no letter-spacing */
 html[lang="ar"] * {
   letter-spacing: 0 !important;
+}
+
+html[dir="rtl"] {
+  --panel-offset: -100%;
 }
 
 body {
@@ -246,8 +281,7 @@ button:disabled {
   color: var(--text-on-accent);
 }
 
-
-/* ---------- Outline reset (links, buttons, inputs, tab focus) ---------- */
+/* ---------- Outline reset (transparent, but kept for forced-colors / High Contrast) ---------- */
 *,
 *:focus,
 *:focus-visible,
@@ -255,7 +289,8 @@ a:focus,
 a:focus-visible,
 button:focus,
 button:focus-visible {
-  outline: none !important;
+  outline: 2px solid transparent !important;
+  outline-offset: 2px;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -301,7 +336,8 @@ textarea::placeholder {
 input:focus,
 textarea:focus,
 select:focus {
-  outline: none;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
   border-color: var(--accent-500);
   box-shadow: 0 0 0 3px rgba(184, 168, 138, 0.3);
 }
@@ -360,5 +396,44 @@ select:autofill {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Loading bar ---------- */
+@keyframes loading-grow {
+  0% {
+    transform: scaleX(0);
+  }
+  80%,
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-loading-grow {
+    animation: none;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    transform: translateX(var(--panel-offset));
+  }
+}
+@keyframes panel-out {
+  to {
+    transform: translateX(var(--panel-offset));
+  }
+}
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes overlay-out {
+  to {
+    opacity: 0;
   }
 }
