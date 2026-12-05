@@ -7,13 +7,14 @@ import { useLocale, useTranslations } from "next-intl";
 import { PiCaretDownBold, PiCheckBold, PiGlobeLight } from "react-icons/pi";
 
 // Each language is written in its own language, so it is never translated.
-export const LANGUAGE_NAMES: Record<(typeof routing.locales)[number], string> = {
-  ar: "العربية",
-  en: "English",
-  ru: "Русский",
-  fr: "Français",
-  es: "Español",
-};
+export const LANGUAGE_NAMES: Record<(typeof routing.locales)[number], string> =
+  {
+    ar: "العربية",
+    en: "English",
+    ru: "Русский",
+    fr: "Français",
+    es: "Español",
+  };
 
 export default function LanguageSwitcher() {
   const t = useTranslations("Header");
@@ -21,7 +22,7 @@ export default function LanguageSwitcher() {
   const pathname = usePathname();
 
   return (
-    <DropdownMenu.Root modal={false} dir={locale === "ar" ? "rtl" : "ltr"}>
+    <DropdownMenu.Root dir={locale === "ar" ? "rtl" : "ltr"}>
       <DropdownMenu.Trigger asChild>
         <button
           type="button"
@@ -39,9 +40,9 @@ export default function LanguageSwitcher() {
 
       <DropdownMenu.Portal>
         <DropdownMenu.Content
-          align="end"
+          align="center"
           sideOffset={8}
-          className="z-50 min-w-30 rounded-md border border-line-dark bg-dark-elevated p-1 shadow-medium"
+          className="z-50 min-w-30 rounded-md border border-line-dark bg-dark-elevated p-1 shadow-medium data-[state=open]:animate-overlay-in"
         >
           <DropdownMenu.RadioGroup value={locale}>
             {routing.locales.map((code) => (

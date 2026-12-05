@@ -35,7 +35,7 @@ export default function MobileMenu() {
 
         <Dialog.Content
           aria-describedby={undefined}
-          className="fixed inset-y-0 inset-e-0 z-50 flex w-[85%] max-w-sm flex-col gap-8 overflow-y-auto border-s border-line-dark bg-dark p-6 text-on-dark data-[state=closed]:animate-panel-out data-[state=open]:animate-panel-in xl:hidden"
+          className="fixed inset-y-0 inset-e-0 z-50 flex w-[85%] max-w-sm flex-col gap-4 md:gap-8 overflow-y-auto border-s border-line-dark bg-dark p-6 text-on-dark data-[state=closed]:animate-panel-out data-[state=open]:animate-panel-in xl:hidden"
         >
           <Dialog.Title className="sr-only">{t("menu")}</Dialog.Title>
 

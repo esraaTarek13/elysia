@@ -2,16 +2,16 @@ import { cn } from "@/utils/cn";
 import Image from "next/image";
 
 const SIZES = {
-  xs: "min-h-20",
+  xs: "min-h-[10svh]",
   sm: "min-h-72 md:min-h-80",
-  md: "min-h-96 md:min-h-112",
+  md: "min-h-[65svh]",
   lg: "min-h-[90svh]",
 } as const;
 
 const OVERLAYS = {
   directional:
-    "bg-primary-950/75 md:bg-transparent md:bg-linear-to-r md:from-primary-950/95 md:from-20% md:via-primary-950/65 md:via-45% md:to-transparent md:to-80% rtl:-scale-x-100",
-  uniform: "bg-primary-950/60",
+    "bg-primary-950/75 md:bg-transparent md:bg-linear-to-r md:from-primary-950/95 md:from-  20% md:via-primary-950/65 md:via-45% md:to-transparent md:to-80% rtl:-scale-x-100",
+  uniform: "bg-primary-950/75",
 } as const;
 
 interface HeroProps {

@@ -84,6 +84,25 @@
       }
     }
   },
+  "store": {
+    "hero": {
+      "badge": "Collection de cercueils",
+      "title": "Cercueils de rapatriement et solutions de cercueils hermétiques",
+      "description": "Cercueils en bois haut de gamme, doublés de zinc et scellés à chaud, entièrement conformes à la réglementation IATA, pour le rapatriement international et le transport local dans la dignité.",
+      "features": {
+        "iata": "Conforme aux normes aériennes IATA",
+        "sealed": "Étanchéité hermétique 100 % zinc",
+        "delivery": "Livraison à l'aéroport et à destination"
+      }
+    },
+    "toolbar": {
+      "searchLabel": "Rechercher des produits",
+      "searchPlaceholder": "Rechercher des produits...",
+      "filters": "Filtres",
+      "category": "Catégorie",
+      "options": { "all": "Tout", "coffins": "Cercueils", "urns": "Urnes" }
+    }
+  },
   "Footer": {
     "description": "La société Elysia propose des services de transport de défunts avec la plus grande efficacité, en accomplissant toutes les formalités locales et internationales avec dignité et respect.",
     "copyright": "© {year} Société Elysia. Tous droits réservés.",

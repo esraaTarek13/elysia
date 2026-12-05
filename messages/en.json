@@ -84,6 +84,25 @@
       }
     }
   },
+  "store": {
+    "hero": {
+      "badge": "Caskets & Coffins Collection",
+      "title": "Repatriation Caskets & Hermetically Sealed Coffin Solutions",
+      "description": "Premium zinc-lined, heat-sealed wooden caskets, fully compliant with IATA air transport regulations, for international repatriation and dignified local transport.",
+      "features": {
+        "iata": "IATA-Compliant Standards",
+        "sealed": "100% Hermetic Zinc Seal",
+        "delivery": "Airport & Local Delivery"
+      }
+    },
+    "toolbar": {
+      "searchLabel": "Search products",
+      "searchPlaceholder": "Search products...",
+      "filters": "Filters",
+      "category": "Category",
+      "options": { "all": "All", "coffins": "Coffins", "urns": "Urns" }
+    }
+  },
   "Footer": {
     "description": "Elysia Company offers deceased transportation services with the highest efficiency, completing all local and international procedures with utmost dignity and respect.",
     "copyright": "© {year} Elysia Company. All rights reserved.",

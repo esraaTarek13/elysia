@@ -84,6 +84,25 @@
       }
     }
   },
+  "store": {
+    "hero": {
+      "badge": "Catálogo de ataúdes",
+      "title": "Ataúdes de repatriación y soluciones de féretros herméticos",
+      "description": "Ataúdes de madera de primera calidad, forrados de zinc y sellados térmicamente, totalmente conformes con la normativa IATA, para la repatriación internacional y el traslado local con la máxima dignidad.",
+      "features": {
+        "iata": "Cumple las normas de vuelo IATA",
+        "sealed": "Sellado hermético de zinc al 100 %",
+        "delivery": "Entrega en aeropuerto y destino local"
+      }
+    },
+    "toolbar": {
+      "searchLabel": "Buscar productos",
+      "searchPlaceholder": "Buscar productos...",
+      "filters": "Filtros",
+      "category": "Categoría",
+      "options": { "all": "Todo", "coffins": "Ataúdes", "urns": "Urnas" }
+    }
+  },
   "Footer": {
     "description": "La empresa Elysia ofrece servicios de traslado de fallecidos con la máxima eficiencia, gestionando todos los trámites locales e internacionales con total dignidad y respeto.",
     "copyright": "© {year} Empresa Elysia. Todos los derechos reservados.",
